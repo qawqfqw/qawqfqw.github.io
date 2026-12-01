@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После подключения домена добавь строку с картой сайта:
+# Sitemap: https://sto-master63.pages.dev/sitemap.xml
